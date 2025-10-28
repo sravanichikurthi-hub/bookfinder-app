@@ -1,0 +1,7 @@
+{
+  "name": "bookfinder",
+  "displayName": "BookFinder - Personal Book Discovery App",
+  "description": "A modern React application for discovering and managing books using the Open Library API. Perfect for college students to search, filter, and organize their reading lists.",
+  "keywords": ["react", "typescript", "vite", "tailwindcss", "books", "search", "library"],
+  "main": "src/index.html"
+}
